@@ -58,4 +58,4 @@ Backend engineer with **5+ years** building high-throughput, financial-grade pla
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Love%20Pareek-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/love-pareek-376ba1157/)
-[![Email](https://img.shields.io/badge/Gmail-monupareeklg24-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:monupareeklg24@gmail.com)
+[![Email](https://img.shields.io/badge/Gmail-monupareeklg-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:monupareeklg@gmail.com)
