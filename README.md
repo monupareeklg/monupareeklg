@@ -18,7 +18,7 @@ I'm a backend engineer with six years in infrastructure and software. Most of it
 
 Day to day I work in Node.js and Python, with Kafka, Redis and PostgreSQL, deployed on AWS ECS. I've led a small team, set up code review and CI/CD, and published an npm package, [trade-data-generator](https://www.npmjs.com/package/trade-data-generator).
 
-<img src="assets/stats.svg" alt="6+ years in tech · 2M events/day with sub-second queries at MemeChat · 15% less request blocking via RabbitMQ · 5 junior devs mentored" width="100%">
+<img src="assets/stats.svg" alt="6+ years in tech · 2M events/day with sub-second analytics queries · 15% less request blocking via RabbitMQ queues · 5 junior devs mentored" width="100%">
 
 <br>
 
