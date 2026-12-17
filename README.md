@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://monupareeklg.github.io"><img src="assets/hero.svg" alt="Luv Pareek — Backend engineer. I write the matching engines and order flow behind trading platforms." width="100%"></a>
+<a href="https://monupareeklg.github.io"><img src="assets/hero.svg" alt="Luv Pareek — Backend engineer. I design the systems and architecture that keep products fast, reliable and scalable." width="100%"></a>
 
 <br>
 
@@ -14,11 +14,11 @@
 
 <img src="assets/h-about.svg" alt="(01) About" width="100%">
 
-I'm a backend engineer with six years in infrastructure and software. Most of it was spent building a crypto and multi-asset trading platform: the **matching engine**, real-time **order flow**, wallets and KYC.
+I'm a backend engineer with six years in infrastructure and software. Most of it was spent building **high-throughput backend systems**: APIs, event-driven services, real-time data pipelines, wallets and KYC.
 
 Day to day I work in Node.js and Python, with Kafka, Redis and PostgreSQL, deployed on AWS ECS. I've led a small team, set up code review and CI/CD, and published an npm package, [trade-data-generator](https://www.npmjs.com/package/trade-data-generator).
 
-<img src="assets/stats.svg" alt="6+ years in tech · 1000s orders/sec on the Technoloader exchange · 2M events/day with sub-second queries at MemeChat · 5 junior devs mentored" width="100%">
+<img src="assets/stats.svg" alt="6+ years in tech · 2M events/day with sub-second queries at MemeChat · 15% less request blocking via RabbitMQ · 5 junior devs mentored" width="100%">
 
 <br>
 
@@ -37,15 +37,15 @@ Day to day I work in Node.js and Python, with Kafka, Redis and PostgreSQL, deplo
 ### Technoloader Pvt Ltd &nbsp;·&nbsp; Team Lead, Backend Engineering
 <sub>`07/2021 – 09/2025`</sub>
 
-- Led backend for a spot-trading crypto exchange with thousands of concurrent users: Node.js REST APIs plus a separate WebSocket server for live orders and market data.
-- Wrote the matching engine on MySQL and Redis Pub/Sub. It handles order execution, fills and trade settlement.
-- Designed a multi-asset trading platform (crypto, forex, equity, futures) as microservices on Node.js, Kafka, Redis and MySQL, handling thousands of orders per second. It includes copy trading, P&L dashboards and margin and risk modules.
+- Led backend for a high-traffic platform with thousands of concurrent users: Node.js REST APIs plus a separate WebSocket server for real-time updates.
+- Built the core transaction engine on MySQL and Redis Pub/Sub, handling execution and settlement.
+- Designed a multi-service platform on Node.js, Kafka, Redis and MySQL, handling thousands of transactions per second, with reporting dashboards and risk modules.
 - Built wallet services with blockchain node integration: address generation, deposits, withdrawals and fee tracking.
 - Built the KYC/AML flow in Python and FastAPI, with automated verification plus manual review, and an admin panel for user management and risk monitoring.
-- Connected a third-party liquidity provider and a PrimeXM FX feed that streams live bid and ask prices.
+- Integrated third-party providers and a live data feed that streams real-time prices.
 - Mentored 5 junior developers, set code review standards and introduced CI/CD pipelines.
 
-`Node.js` `Kafka` `Redis` `MySQL` `WebSockets` `Python` `FastAPI` `FIX` `CI/CD`
+`Node.js` `Kafka` `Redis` `MySQL` `WebSockets` `Python` `FastAPI` `CI/CD`
 
 ### Variable Soft &nbsp;·&nbsp; Linux Server Administrator
 <sub>`05/2020 – 07/2021`</sub>
@@ -61,12 +61,12 @@ Day to day I work in Node.js and Python, with Kafka, Redis and PostgreSQL, deplo
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/monupareeklg"><img src="assets/project-1.svg" alt="Scalable Trading Exchange"></a></td>
-<td width="50%"><a href="https://www.npmjs.com/package/trade-data-generator"><img src="assets/project-2.svg" alt="trade-data-generator"></a></td>
+<td width="50%"><a href="https://github.com/monupareeklg/schema-explorer"><img src="assets/project-1.svg" alt="schema-explorer"></a></td>
+<td width="50%"><a href="https://github.com/monupareeklg/wasserstoff-BackendTask."><img src="assets/project-2.svg" alt="Intelligent Load Balancer"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/monupareeklg/schema-explorer"><img src="assets/project-3.svg" alt="schema-explorer"></a></td>
-<td width="50%"><a href="https://github.com/monupareeklg/wasserstoff-BackendTask."><img src="assets/project-4.svg" alt="Intelligent Load Balancer"></a></td>
+<td width="50%"><a href="https://github.com/monupareeklg"><img src="assets/project-3.svg" alt="Scalable Event-Driven Platform"></a></td>
+<td width="50%"><a href="https://www.npmjs.com/package/trade-data-generator"><img src="assets/project-4.svg" alt="trade-data-generator"></a></td>
 </tr>
 </table>
 
@@ -84,8 +84,6 @@ Day to day I work in Node.js and Python, with Kafka, Redis and PostgreSQL, deplo
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=monupareeklg&show_icons=true&hide_border=false&border_color=1f1f23&border_radius=14&bg_color=0e0e11&title_color=ff8a3d&icon_color=ff8a3d&text_color=ecece6" alt="GitHub stats" />
 <img height="165" src="https://streak-stats.demolab.com?user=monupareeklg&hide_border=false&border=1f1f23&border_radius=14&background=0e0e11&ring=ff8a3d&fire=ff8a3d&currStreakNum=ecece6&currStreakLabel=ff8a3d&sideNums=ecece6&sideLabels=85857f&dates=85857f" alt="GitHub streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=monupareeklg&hide_border=true&bg_color=08080a&color=ff8a3d&line=ff8a3d&point=ecece6&area=true&area_color=ff8a3d" alt="Contribution graph" />
 
 </div>
 
