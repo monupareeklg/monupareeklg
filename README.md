@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://monupareeklg.github.io"><img src="assets/hero.svg" alt="Luv Pareek — Backend engineer. I design the systems and architecture that keep products fast, reliable and scalable." width="100%"></a>
+<a href="https://monupareeklg.github.io"><img src="assets/hero-v2.svg" alt="Luv Pareek — Backend engineer. I design the systems and architecture that keep products fast, reliable and scalable." width="100%"></a>
 
 <br>
 
@@ -12,17 +12,17 @@
 
 <br>
 
-<img src="assets/h-about.svg" alt="(01) About" width="100%">
+<img src="assets/h-about-v2.svg" alt="(01) About" width="100%">
 
 I'm a backend engineer with six years in infrastructure and software. Most of it was spent building **high-throughput backend systems**: APIs, event-driven services, real-time data pipelines, wallets and KYC.
 
 Day to day I work in Node.js and Python, with Kafka, Redis and PostgreSQL, deployed on AWS ECS. I've led a small team, set up code review and CI/CD, and published an npm package, [trade-data-generator](https://www.npmjs.com/package/trade-data-generator).
 
-<img src="assets/stats.svg" alt="6+ years in tech · 2M events/day with sub-second analytics queries · 15% less request blocking via RabbitMQ queues · 5 junior devs mentored" width="100%">
+<img src="assets/stats-v2.svg" alt="6+ years in tech · 2M events/day with sub-second analytics queries · 15% less request blocking via RabbitMQ queues · 5 junior devs mentored" width="100%">
 
 <br>
 
-<img src="assets/h-experience.svg" alt="(02) Experience" width="100%">
+<img src="assets/h-experience-v2.svg" alt="(02) Experience" width="100%">
 
 ### MemeChat &nbsp;·&nbsp; Backend Engineer
 <sub>`09/2025 – 11/2026`</sub>
@@ -57,28 +57,28 @@ Day to day I work in Node.js and Python, with Kafka, Redis and PostgreSQL, deplo
 
 <br>
 
-<img src="assets/h-projects.svg" alt="(03) Projects" width="100%">
+<img src="assets/h-projects-v2.svg" alt="(03) Projects" width="100%">
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/monupareeklg/schema-explorer"><img src="assets/project-1.svg" alt="schema-explorer"></a></td>
-<td width="50%"><a href="https://github.com/monupareeklg/wasserstoff-BackendTask."><img src="assets/project-2.svg" alt="Intelligent Load Balancer"></a></td>
+<td width="50%"><a href="https://github.com/monupareeklg/schema-explorer"><img src="assets/project-1-v2.svg" alt="schema-explorer"></a></td>
+<td width="50%"><a href="https://github.com/monupareeklg/wasserstoff-BackendTask."><img src="assets/project-2-v2.svg" alt="Intelligent Load Balancer"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/monupareeklg"><img src="assets/project-3.svg" alt="Scalable Event-Driven Platform"></a></td>
-<td width="50%"><a href="https://www.npmjs.com/package/trade-data-generator"><img src="assets/project-4.svg" alt="trade-data-generator"></a></td>
+<td width="50%"><a href="https://github.com/monupareeklg"><img src="assets/project-3-v2.svg" alt="Scalable Event-Driven Platform"></a></td>
+<td width="50%"><a href="https://www.npmjs.com/package/trade-data-generator"><img src="assets/project-4-v2.svg" alt="trade-data-generator"></a></td>
 </tr>
 </table>
 
 <br>
 
-<img src="assets/h-stack.svg" alt="(04) Stack" width="100%">
+<img src="assets/h-stack-v2.svg" alt="(04) Stack" width="100%">
 
-<img src="assets/stack.svg" alt="Node.js, Python, Kafka, Redis, PostgreSQL, FastAPI, WebSockets, AWS ECS, RabbitMQ, ClickHouse, Docker, Kubernetes, MySQL, Socket.io, Express, Linux, MongoDB, GCP, Git, CI/CD, React, Next.js, Redux, Vite" width="100%">
+<img src="assets/stack-v2.svg" alt="Node.js, Python, Kafka, Redis, PostgreSQL, FastAPI, WebSockets, AWS ECS, RabbitMQ, ClickHouse, Docker, Kubernetes, MySQL, Socket.io, Express, Linux, MongoDB, GCP, Git, CI/CD, React, Next.js, Redux, Vite" width="100%">
 
 <br>
 
-<img src="assets/h-activity.svg" alt="(05) Activity" width="100%">
+<img src="assets/h-activity-v2.svg" alt="(05) Activity" width="100%">
 
 <div align="center">
 
@@ -89,7 +89,7 @@ Day to day I work in Node.js and Python, with Kafka, Redis and PostgreSQL, deplo
 
 <br>
 
-<img src="assets/h-contact.svg" alt="(06) Contact" width="100%">
+<img src="assets/h-contact-v2.svg" alt="(06) Contact" width="100%">
 
 ## Need a backend that *holds up* under load?
 
